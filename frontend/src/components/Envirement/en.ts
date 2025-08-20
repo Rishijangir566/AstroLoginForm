@@ -39,7 +39,11 @@ product: {
     success: "Product added successfully ✅",
     error: "Failed to add product ❌",
   },
-
+ googleCallback: {
+    title: "Google Authentication",
+    verifying: "Verifying your Google account...",
+    processing: "Processing...",
+  },
 
 }
 export default en
